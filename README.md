@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**highskyit/highskyit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+https://highskyit.com/course/redhat-certified-engineer-rhce/
 
 Here are some ideas to get you started:
 
